@@ -1,12 +1,44 @@
+"eng"
+# Red Ray Tracing II
+
+**Version:** Beta 1.1  
+**Game:** Red Dead Redemption 2  
+**Requirements/Loader:** Lenny's Mod Loader/LML
+
+## About the Mod
+
+Red Ray Tracing II is a visual preset for Red Dead Redemption II on PC.
+
+This mod uses RDR2's built-in lighting system. The name “Ray Tracing” describes the intended visual style; this mod does not add hardware ray tracing or alter the game's renderer.
+
+## Installation
+
+1. Make sure LML is installed and the game is closed.
+2. Create a folder named **Red Ray Tracing II** inside `lml`, then copy all the files from this package into it.
+3. Enable the **Red Ray Tracing II** mod in the LML mod manager.
+4. If using other visual mods, adjust the mod load order so this weather and lighting profile is not overwritten.
+
+## Notes
+
+- Effects and performance may vary depending on your graphics settings, hardware, weather, time of day, and in-game location.
+- Extended reflections and shadows may increase GPU load.
+- Footprints still follow the game's default decal system and surface conditions.
+- Not all in-game conditions have been tested following the Beta 1.1 preset changes.
+
+
+
+
+
+"ind"
 # Red Ray Tracing II
 
 **Versi:** Beta 1.1  
 **Game:** Red Dead Redemption 2  
-**Jenis:** Mod cuaca, pencahayaan, bayangan, dan refleksi untuk Lenny’s Mod Loader (LML).
+**Yang dibutuhkan/Loadernya** Lenny Mod Loader/LML
 
 ## Tentang mod
 
-Red Ray Tracing II adalah preset visual turunan dari **Natural Light Reworked (NLR)**. Profil cuaca dan pencahayaan disesuaikan untuk memberi ambient occlusion, ambient bounce, bayangan, refleksi, hujan, dan tampilan NPC yang lebih kuat, dengan warna netral sedikit hangat.
+Red Ray Tracing II adalah preset visual untuk Red Dead Redemption II PC.
 
 Mod ini memakai sistem pencahayaan bawaan RDR2. Nama “Ray Tracing” menjelaskan gaya visual yang dituju; mod ini tidak menambahkan ray tracing perangkat keras atau mengubah renderer game.
 
@@ -23,7 +55,3 @@ Mod ini memakai sistem pencahayaan bawaan RDR2. Nama “Ray Tracing” menjelask
 - Refleksi dan bayangan yang lebih jauh dapat menambah beban GPU.
 - Jejak kaki tetap mengikuti sistem decal dan kondisi permukaan bawaan game.
 - Belum semua kondisi game diuji setelah perubahan preset Beta 1.1.
-
-## Kredit dan asal
-
-Preset ini merupakan modifikasi dari **Natural Light Reworked** oleh **rzzzblend**. Silakan lihat [halaman NLR di Nexus Mods](https://www.nexusmods.com/reddeadredemption2/mods/7839) untuk informasi sumber dan izin penggunaan aset.
